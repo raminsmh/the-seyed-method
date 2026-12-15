@@ -1,6 +1,6 @@
 {
   "name": "the-seyed-method",
-  "displayName": "THE SEYED METHOD",
+  "displayName": "Seyed Method, Strategic Marketing Advisor",
   "version": "0.1.0",
   "description": "Eine klare Empfehlung für eine konkrete Marketingfrage.",
   "author": {
@@ -14,7 +14,7 @@
     "Marketing",
     "Positionierung"
   ],
-  "icon": "./assets/tsm-s-icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "supportUrl": "https://www.seyedmethod.com/support/",
   "privacyPolicyUrl": "https://www.seyedmethod.com/datenschutz/",
   "termsOfServiceUrl": "https://www.seyedmethod.com/nutzungsbedingungen/"
