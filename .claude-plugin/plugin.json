@@ -1,0 +1,21 @@
+{
+  "name": "the-seyed-method",
+  "displayName": "THE SEYED METHOD",
+  "version": "0.1.0",
+  "description": "Eine klare Empfehlung für eine konkrete Marketingfrage.",
+  "author": {
+    "name": "Ramin Seyed",
+    "url": "https://www.seyedmethod.com/"
+  },
+  "keywords": [
+    "Ramin Seyed",
+    "Seyed Method",
+    "The Seyed Method",
+    "Marketing",
+    "Positionierung"
+  ],
+  "icon": "./assets/tsm-s-icon.png",
+  "supportUrl": "https://www.seyedmethod.com/support/",
+  "privacyPolicyUrl": "https://www.seyedmethod.com/datenschutz/",
+  "termsOfServiceUrl": "https://www.seyedmethod.com/nutzungsbedingungen/"
+}
