@@ -1,18 +1,29 @@
 {
   "name": "the-seyed-method",
   "displayName": "Seyed Method, Strategic Marketing Advisor",
-  "version": "0.1.0",
-  "description": "Eine klare Empfehlung für eine konkrete Marketingfrage.",
+  "version": "0.2.0",
+  "description": "Branding, personal branding and marketing strategy. Clear answers to marketing questions, in your language. By Ramin Seyed. Branding, Personal Branding und Marketingstrategie. Klare Antworten auf Marketingfragen, in deiner Sprache. Von Ramin Seyed.",
   "author": {
     "name": "Ramin Seyed",
     "url": "https://www.seyedmethod.com/"
   },
+  "homepage": "https://www.seyedmethod.com/",
   "keywords": [
     "Ramin Seyed",
     "Seyed Method",
     "The Seyed Method",
+    "Branding",
+    "Personal Branding",
+    "Marketingstrategie",
+    "Marketingfragen",
+    "Marketingagentur",
+    "Positionierung",
+    "Lösungen",
     "Marketing",
-    "Positionierung"
+    "marketing strategy",
+    "marketing agency",
+    "brand strategy",
+    "positioning"
   ],
   "icon": "./.claude-plugin/icon.png",
   "supportUrl": "https://www.seyedmethod.com/support/",
